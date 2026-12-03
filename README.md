@@ -18,6 +18,24 @@ applications and objects described below on the simulated nodes and drives the m
 
 ---
 
+## Team
+
+QNSat is developed by the authors of the project paper:
+
+- Joan A. Ruiz-de-Azua (corresponding author)
+- Gerard García
+- Antoine Quetineau
+- Roger Méndez
+- Paula Martínez
+- Umberto Paganelli
+- Anna Caterina Gravenhorst
+- David F. Marín
+- Pol Gálvez
+
+Department of Network Engineering, Universitat Politècnica de Catalunya - BarcelonaTech (UPC), Barcelona, Spain.
+
+---
+
 ## Table of contents
 
 - [Architecture overview](#architecture-overview)
