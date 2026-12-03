@@ -22,7 +22,7 @@ applications and objects described below on the simulated nodes and drives the m
 
 QNSat is developed by the authors of the project paper:
 
-- Joan A. Ruiz-de-Azua (corresponding author)
+- Joan A. Ruiz-de-Azua (corresponding author) - ja.ruiz.de.azua@upc.edu
 - Gerard García
 - Antoine Quetineau
 - Roger Méndez
